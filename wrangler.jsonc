@@ -1,0 +1,8 @@
+{
+  "name": "app-music",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-01",
+  "kv_namespaces": [{ "binding": "SC_KV" }],
+  // isi dengan link download APK supaya tombol "Download APK" muncul
+  "vars": { "APK_URL": "" }
+}
